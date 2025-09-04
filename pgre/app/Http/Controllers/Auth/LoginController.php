@@ -52,12 +52,9 @@ class LoginController extends Controller
     protected function validateLogin(Request $request)
     {
         $this->validate($request, [
-            $this->username() => 'exists:users,' . $this->username() . ',is_active,1',
+            $this->username() => 'required|string|email',
             'password' => 'required|string',
-        ],
-            [
-                $this->username() . '.exists' => 'Dados de login inválidos ou a conta encontra-se desativada!'
-            ]);
+        ]);
     }
 
 

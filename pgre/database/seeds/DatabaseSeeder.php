@@ -20,6 +20,8 @@ class DatabaseSeeder extends Seeder
         $this->call(EquipmentTypeSeeder::class);
         $this->call(EquipmentSeeder::class);
         $this->call(RequisitionLevelSeeder::class);
+        $this->call(RequisitionSeeder::class);
+        $this->call(AdditionalDataSeeder::class);
 
     }
 }
